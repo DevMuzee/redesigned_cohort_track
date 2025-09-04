@@ -7,7 +7,7 @@ from sqlalchemy import create_engine
 
 print('Extracting data from local server...........')
 df= pd.read_excel(r"C:/Users/abdulmuiz.adewale/OneDrive - Tolaram Pte Ltd/Project Done/Data/Online Retail.xlsx")
-#print(f'Extracted {len(df)} rows and {len(df.columns)} columns')
+print(f'Extracted {len(df)} rows and {len(df.columns)} columns')
 
 
 #Option 2: Transformation stage
@@ -33,7 +33,7 @@ cleaned_df.columns= cleaned_df.columns.str.lower()
 #Option 3: Loading into the Database
 #connecting to the database
 db_user='neondb_owner'
-db_pass='npg_rHi7UcaMfOX6'
+db_pass='*********************'
 db_host='ep-aged-sunset-a969tbv8-pooler.gwc.azure.neon.tech'
 db_port='5432'
 db_name='abdulmuiz9897'
